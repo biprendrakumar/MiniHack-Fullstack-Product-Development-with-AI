@@ -1,0 +1,29 @@
+.about-page {
+    padding: 40px 0 0;
+}
+
+.about-hero {
+    padding: 28px;
+    margin-bottom: 20px;
+}
+
+.about-hero h1 {
+    margin: 0 0 10px;
+    font-size: 2rem;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.about-card {
+    padding: 20px;
+}
+
+@media (max-width: 768px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+}
