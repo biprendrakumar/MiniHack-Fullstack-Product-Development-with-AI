@@ -1,0 +1,90 @@
+.activity-card {
+    background: #fff;
+    border-radius: 24px;
+    padding: 24px;
+    box-shadow: 0 18px 50px rgba(15, 23, 42, 0.08);
+    height: fit-content;
+}
+
+.card-header h3 {
+    margin: 0 0 20px;
+    font-size: 1.05rem;
+    color: #0f172a;
+}
+
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: relative;
+    margin-bottom: 24px;
+}
+
+.timeline-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    position: relative;
+}
+
+.timeline-dot {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    z-index: 2;
+}
+
+.timeline-dot.completed {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.timeline-dot.pending {
+    background: #e2e8f0;
+    color: #64748b;
+}
+
+.timeline-line {
+    position: absolute;
+    left: 16px;
+    top: 34px;
+    width: 2px;
+    height: 28px;
+    background: #e2e8f0;
+}
+
+.timeline-content p {
+    margin: 0;
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.timeline-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 18px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.footer-label {
+    display: inline-block;
+    color: #64748b;
+    font-size: 0.8rem;
+    margin-bottom: 6px;
+}
+
+.timeline-footer p {
+    margin: 2px 0;
+    font-weight: 600;
+    color: #334155;
+}
+
+@media (max-width: 768px) {
+    .timeline-footer {
+        flex-direction: column;
+    }
+}

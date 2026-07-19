@@ -1,0 +1,59 @@
+{
+    "courses": [
+        {
+            "id": 1,
+            "title": "React 19 Masterclass",
+            "instructor": "Daniel Brooks",
+            "duration": "12 weeks",
+            "lessons": 48,
+            "price": 89,
+            "rating": 4.9,
+            "category": "Development",
+            "difficulty": "Intermediate",
+            "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=900&q=80",
+            "description": "Build modern, production-ready React applications with hooks, routing, and performance strategies.",
+            "enrolled": 1280,
+            "progress": 72
+        },
+        {
+            "id": 2,
+            "title": "UI/UX Design Systems",
+            "instructor": "Maya Chen",
+            "duration": "8 weeks",
+            "lessons": 32,
+            "price": 69,
+            "rating": 4.8,
+            "category": "Design",
+            "difficulty": "Beginner",
+            "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80",
+            "description": "Create scalable design systems and polished user experiences for modern products.",
+            "enrolled": 940,
+            "progress": 45
+        },
+        {
+            "id": 3,
+            "title": "AI for Product Managers",
+            "instructor": "Sofia Alvarez",
+            "duration": "6 weeks",
+            "lessons": 24,
+            "price": 59,
+            "rating": 4.7,
+            "category": "AI",
+            "difficulty": "Beginner",
+            "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=900&q=80",
+            "description": "Learn how to apply AI tools productively to improve user experiences and team workflows.",
+            "enrolled": 760,
+            "progress": 88
+        }
+    ],
+    "users": [
+        {
+            "id": 1,
+            "name": "Ava Martin",
+            "email": "ava@example.com",
+            "role": "student"
+        }
+    ],
+    "reviews": [],
+    "notifications": []
+}

@@ -1,0 +1,42 @@
+.dashboard-shell {
+    display: flex;
+    min-height: 100vh;
+    background: #f5f7fb;
+}
+
+.dashboard-main {
+    flex: 1;
+    padding: 28px 32px 40px;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.7fr) minmax(300px, 0.8fr);
+    gap: 24px;
+    align-items: start;
+}
+
+.main-column,
+.side-column {
+    min-width: 0;
+}
+
+@media (max-width: 1024px) {
+    .dashboard-shell {
+        display: block;
+    }
+
+    .dashboard-main {
+        padding: 24px 20px 32px 72px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-main {
+        padding: 70px 16px 24px;
+    }
+}
