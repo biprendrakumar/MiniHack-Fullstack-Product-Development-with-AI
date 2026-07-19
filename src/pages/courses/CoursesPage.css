@@ -1,0 +1,35 @@
+.courses-page {
+    padding: 40px 0 0;
+}
+
+.courses-header {
+    padding: 24px;
+    margin-bottom: 20px;
+}
+
+.courses-header h1 {
+    margin: 0 0 8px;
+    font-size: 1.9rem;
+}
+
+.courses-header p {
+    color: var(--muted);
+}
+
+.filters {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 18px;
+}
+
+.filters .input,
+.filters .select {
+    min-width: 180px;
+}
+
+@media (max-width: 768px) {
+    .filters {
+        flex-direction: column;
+    }
+}

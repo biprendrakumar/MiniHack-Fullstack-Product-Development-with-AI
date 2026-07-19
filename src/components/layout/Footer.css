@@ -1,0 +1,31 @@
+.footer {
+    background: #0f172a;
+    color: #e2e8f0;
+    padding: 56px 0 40px;
+    margin-top: 50px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 24px;
+}
+
+.footer h3,
+.footer h4 {
+    margin-top: 0;
+    color: #fff;
+}
+
+.footer p,
+.footer a {
+    color: #cbd5e1;
+    display: block;
+    margin-bottom: 8px;
+}
+
+@media (max-width: 768px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}
