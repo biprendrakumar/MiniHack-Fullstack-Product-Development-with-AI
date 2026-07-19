@@ -2,15 +2,10 @@
     position: sticky;
     top: 0;
     z-index: 30;
-    background: rgba(255, 255, 255, 0.9);
+    background: var(--navbar-bg);
     backdrop-filter: blur(16px);
-    border-bottom: 1px solid #e2e8f0;
-}
-
-.navbar-dark {
-    background: rgba(15, 23, 42, 0.92);
-    border-color: #334155;
-    color: #fff;
+    border-bottom: 1px solid var(--border);
+    color: var(--text);
 }
 
 .navbar-inner {
@@ -46,10 +41,6 @@
     font-weight: 600;
 }
 
-.navbar-dark .nav-links {
-    color: #cbd5e1;
-}
-
 .nav-links a.active {
     color: var(--primary);
 }
@@ -65,7 +56,8 @@
     height: 42px;
     border-radius: 50%;
     border: 1px solid var(--border);
-    background: #fff;
+    background: var(--card);
+    color: var(--text);
     display: grid;
     place-items: center;
     position: relative;

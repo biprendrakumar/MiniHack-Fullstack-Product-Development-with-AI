@@ -14,6 +14,7 @@ import InstructorDashboardPage from './pages/dashboard/InstructorDashboardPage';
 import AdminDashboardPage from './pages/dashboard/AdminDashboardPage';
 import ProfilePage from './pages/ProfilePage';
 import ContactPage from './pages/ContactPage';
+import CartPage from './pages/cart/CartPage';
 import NotFoundPage from './pages/NotFoundPage';
 import ProtectedRoute from './components/common/ProtectedRoute';
 
@@ -25,6 +26,7 @@ function App() {
                 <Route path="/about" element={<AboutPage />} />
                 <Route path="/courses" element={<CoursesPage />} />
                 <Route path="/course/:id" element={<CourseDetailPage />} />
+                <Route path="/cart" element={<CartPage />} />
                 <Route path="/profile" element={<ProtectedRoute><ProfilePage /></ProtectedRoute>} />
                 <Route path="/contact" element={<ContactPage />} />
                 <Route path="/dashboard/student" element={<ProtectedRoute><StudentDashboardPage /></ProtectedRoute>} />
