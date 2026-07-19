@@ -12,7 +12,7 @@ const Navbar = () => {
     const { cart } = useCart();
 
     return (
-        <header className={`navbar ${darkMode ? 'navbar-dark' : ''}`}>
+        <header className="navbar">
             <div className="container navbar-inner">
                 <Link to="/" className="brand">
                     <span className="brand-mark">L</span>
@@ -23,6 +23,7 @@ const Navbar = () => {
                     <NavLink to="/" end>Home</NavLink>
                     <NavLink to="/about">About</NavLink>
                     <NavLink to="/courses">Courses</NavLink>
+                    <NavLink to="/cart">Cart</NavLink>
                     <NavLink to="/contact">Contact</NavLink>
                     {user ? <NavLink to="/profile">Profile</NavLink> : <NavLink to="/login">Login</NavLink>}
                 </nav>
@@ -31,10 +32,10 @@ const Navbar = () => {
                     <button className="icon-btn" onClick={() => setDarkMode(!darkMode)} aria-label="Toggle theme">
                         {darkMode ? <FiSun /> : <FiMoon />}
                     </button>
-                    <button className="icon-btn" aria-label="Cart">
+                    <Link to="/cart" className="icon-btn" aria-label="Cart">
                         <FiShoppingCart />
                         {cart.length > 0 && <span className="cart-badge">{cart.length}</span>}
-                    </button>
+                    </Link>
                     {user ? (
                         <button className="btn btn-primary" onClick={logout}>Logout</button>
                     ) : (

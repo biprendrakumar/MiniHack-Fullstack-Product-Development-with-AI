@@ -79,7 +79,7 @@ const Footer = () => {
 
                         <div className="contact-item">
                             <FaPhoneAlt />
-                            <span>+91 98765 43210</span>
+                            <span>7237084951</span>
                         </div>
 
                         <div className="contact-item">

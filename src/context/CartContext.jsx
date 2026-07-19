@@ -11,7 +11,12 @@ export const CartProvider = ({ children }) => {
 
     const removeFromCart = (id) => setCart((prev) => prev.filter((item) => item.id !== id));
 
-    const value = useMemo(() => ({ cart, addToCart, removeFromCart }), [cart]);
+    const clearCart = () => setCart([]);
+
+    const value = useMemo(
+        () => ({ cart, addToCart, removeFromCart, clearCart }),
+        [cart]
+    );
 
     return <CartContext.Provider value={value}>{children}</CartContext.Provider>;
 };
