@@ -87,9 +87,73 @@ The mock backend (`db.json`) exposes the following resources via `json-server`:
 
 Standard `json-server` REST conventions apply (`GET`, `POST`, `PUT`, `PATCH`, `DELETE` on each resource, plus filtering/sorting via query params).
 
-## 🤝 Contributing
+# EventHive — Event Booking Platform (MERN Stack)
 
-Contributions, issues, and feature requests are welcome. Feel free to fork the repo and open a pull request.
+EventHive is a full-stack MERN-based event booking platform built for an event management startup. It gives visitors a digital storefront to browse curated event packages (weddings, corporate events, birthday parties, social gatherings), view details and pricing, and submit booking enquiries — while giving the business owner a centralized admin panel to manage leads and packages.
+
+## 📄 Project Synopsis
+
+**Topic:** EventHive — Event Booking Platform (MERN Stack)
+**Institution:** GLA University, Mathura — Department of Computer Engineering Applications
+**Mentor:** Mr. Akash Kumar Chaudhary (Technical Trainer)
+
+### About the Project
+EventHive replaces manual, phone-based, or in-person client interactions with a structured, always-available online presence — allowing the startup to capture leads efficiently, respond faster, and manage bookings from one place.
+
+### Objective
+- Design a visually appealing website that showcases the startup's event packages
+- Allow visitors to browse packages, view details, and submit booking/enquiry requests
+- Give the business owner (admin) a dashboard to view, manage, and respond to leads and bookings
+
+### Scope
+- Public-facing website with package images, descriptions, and pricing
+- Lead/booking capture form (event requirements, preferred dates, contact details)
+- Admin panel for managing packages, leads, and booking status
+- Scalable architecture, extendable to payments, calendar availability, and reviews
+
+### Tech Stack
+
+| Layer | Technology |
+|---|---|
+| Frontend | React.js, HTML5, CSS3, Bootstrap/Tailwind CSS |
+| Backend | Node.js, Express.js (REST APIs) |
+| Database | MongoDB |
+
+### Modules
+- **Home/Landing Module** — Overview of the startup and navigation
+- **Package Showcase Module** — Lists event packages with images, descriptions, pricing
+- **Booking/Lead Capture Module** — Client enquiry form (requirements, date, contact, package)
+- **Admin Module** — Login, view/manage leads and bookings, add/edit/delete packages
+- **Notification Module** *(optional extension)* — Email/SMS confirmation on booking submission
+
+### System Requirements
+- **OS:** Windows 10/11, macOS, or Linux
+- **Software:** Node.js, MongoDB, VS Code, Git, modern browser
+
+### Hardware Requirements
+- Processor: Intel Core i3 or higher (i5 recommended)
+- RAM: 4 GB minimum (8 GB recommended)
+- Storage: 5 GB+ free space
+- Internet connection required
+
+📎 **Full synopsis document:** [EventHive_Project_Synopsis.pdf](./docs/EventHive_Project_Synopsis.pdf)
+
+## 🚀 Getting Started
+
+```bash
+git clone <your-repo-url>
+cd EventHive
+npm install
+npm run dev
+```
+
+## 🤝 Contributors
+
+- Biprendra Kumar (2415000461)
+- Aditya Yadav (2415000124)
+- Jitendra Chauhan (2415000735)
+- Manisha Sharma (2415000938)
+- Amritanjai Singh (2415000197)
 
 ## 📄 License
 
